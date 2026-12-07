@@ -29,7 +29,7 @@ El proyecto se desarrolla en las siguientes etapas:
 6. **Segmentación de clientes:** clasificación según nivel de uso (Bajo uso, Uso medio y Alto uso) y edad (Joven, Adulto y Adulto Mayor).
 7. **Insights ejecutivos:** interpretación de resultados y elaboración de recomendaciones comerciales para ConnectaTel.
 
-## 🛠️ Herramientas utilizadas
+## Herramientas utilizadas
 
 - Python
 - Pandas: manipulación y limpieza de datos.
